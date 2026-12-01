@@ -479,6 +479,30 @@ export const webProjects = {
 // GAME PROJECTS 
 export const gameProjects = [
   {
+    title: "Meja Hijau: Asap & Birokrasi",
+    track: "game",
+    role: "GAME DESIGNER & PROGRAMMER", // TODO: verify role
+    engine: "Unity 6",
+    platform: "Android",
+    highlights: [
+      "Built a 15-day, three-act decision loop driven by 46 ScriptableObject documents, delayed consequences, and daily weather",
+      "Balanced six endings through simulated playthroughs; added save/continue, settings, and a collectible ending archive",
+      "Created a Unity editor builder for scenes, data, and placeholder art, plus voiced calls with BGM ducking",
+    ],
+    studio: "Personal Project · Solo · Released / Android",
+    icon: null,
+    youtubeId: "dR5RKP5RfIY",
+    video: null,
+    gameplayLink: "https://youtu.be/dR5RKP5RfIY",
+    link: "https://jemsdiggory.itch.io/meja-hijau-asap-birokrasi",
+    linkLabel: "Play on itch.io ↗",
+    description:
+      "A 2D pixel-art desk simulation and dark political satire about forest and peatland fires in Indonesia. Stamp permits and budgets over 15 working days while balancing Treasury, Public Image, and Forest health. I designed and built it solo in Unity 6, using AI-assisted programming and art tools, from GDD to a released Android build.",
+    type: "2D PIXEL ART DESK SIMULATION",
+    category: "Game Development",
+    tags: ["Unity 6", "Android", "C#", "2D", "Pixel Art", "ScriptableObject", "Editor Tooling", "Narrative", "Satire", "Audio"],
+  },
+  {
     title: "Blockbound",
     track: "game",
     role: "GAME PROGRAMMER", // TODO: verify role
