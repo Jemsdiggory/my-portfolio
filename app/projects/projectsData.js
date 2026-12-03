@@ -515,7 +515,9 @@ export const gameProjects = [
     ],
     studio: "Game Console & Game AI Class · Tealcean Studio · In Development",
     icon: null,
+    youtubeId: "J5XgVG1aFQs",
     video: null,
+    gameplayLink: "https://youtu.be/J5XgVG1aFQs",
     link: "https://medium.com/@jemsdiggory/blockbound-how-i-turned-my-lecturers-robot-ai-into-a-block-stealing-cat-game-3f86bf82bd37?sharedUserId=jemsdiggory",
     linkLabel: "Devlog #1 on Medium ↗",
     description:
